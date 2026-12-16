@@ -1,2 +1,4 @@
 robotframework==7.2
 robotframework-browser==19.1.2
+# Local proxy for the exercise c-advanced/l-proxy
+mitmproxy==12.3.2
