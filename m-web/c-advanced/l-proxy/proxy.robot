@@ -20,6 +20,7 @@ ${PROXY_PASSWORD}   ${EMPTY}
 Page Comes From The Proxy
     [Documentation]    The host proxy.robotmk.test is not in DNS.
     ...    Only the course proxy can send this page.
+    ...    This test fails until you complete the keyword Browser Init With Proxy.
     New Context
     New Page    http://proxy.robotmk.test
     Get Text    ${SEL_HEADLINE}    ==    Hello from your local proxy
