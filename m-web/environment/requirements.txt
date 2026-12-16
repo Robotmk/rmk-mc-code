@@ -3,3 +3,5 @@ robotframework-browser[bb]>=21.0
 robotframework-crypto==0.3
 robotframework-requests==0.9.7
 robotframework-doctestlibrary==0.33.0
+# Local proxy for the exercise c-advanced/l-proxy
+mitmproxy==12.3.2
