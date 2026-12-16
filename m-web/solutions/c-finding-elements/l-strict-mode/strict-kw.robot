@@ -12,7 +12,7 @@ ${URL}      https://robotframework.org
 
 *** Test Cases ***
 Click The First Link
-    # Strict mode is off until the end of this test (default scope).
-    # Use scope=Suite or scope=Global for a longer period.
-    Set Strict Mode    False
+    # scope=Test: strict mode is off only until the end of this test.
+    # Without scope, the default is Suite: strict mode stays off for all following tests of the suite.
+    Set Strict Mode    False    scope=Test
     Click    ${SEL_ALL_LINKS}

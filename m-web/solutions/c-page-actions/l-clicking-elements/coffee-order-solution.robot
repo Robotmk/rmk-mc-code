@@ -25,12 +25,13 @@ Order Two Coffee
 Order Two Coffee2
     # WHILE loop with "Get Element States".
     # The selector finds more than one button. Strict mode must be off.
+    # scope=Test: strict mode is on again in the next test.
     Click    ${SEL_ESPRESSO}
     Click    ${SEL_CAFE_LATTE}
     Click    ${SEL_CAPPUCCINO}
     Click    ${SEL_AMERICANO}
     Click    ${SEL_CART_LINK}
-    Set Strict Mode    ${False}
+    Set Strict Mode    ${False}    scope=Test
     ${exists}=    Get Element States    ${SEL_ALL_REMOVE_BUTTONS}    evaluate    'visible' in value.name
     WHILE    ${exists}
         Click    ${SEL_ALL_REMOVE_BUTTONS}
