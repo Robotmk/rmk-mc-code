@@ -7,6 +7,8 @@ dependencies:
 - pip:
   - robotframework==7.2
   - robotframework-browser==19.3
+  # Local proxy for the exercise c-advanced/l-proxy
+  - mitmproxy==12.3.2
 
 rccPostInstall:
 - rfbrowser init
